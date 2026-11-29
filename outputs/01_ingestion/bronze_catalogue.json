@@ -1,0 +1,112 @@
+{
+  "catalogue_version": "CAT-2026.11",
+  "owner": "L&D partner (synthetic)",
+  "published": "2026-11-01",
+  "modules": [
+    {
+      "module_id": "sql_foundations",
+      "title": "SQL Foundations",
+      "skills": [
+        "sql"
+      ],
+      "hours": 4,
+      "prerequisites": [],
+      "task": "Complete a query exercise using a synthetic HR analytics dataset.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "python_data_work",
+      "title": "Python for Data Work",
+      "skills": [
+        "python"
+      ],
+      "hours": 5,
+      "prerequisites": [],
+      "task": "Submit a small, tested data-cleaning script.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "handoffs_and_legacy",
+      "title": "Team Handoffs and Legacy Tools",
+      "skills": [
+        "legacy_tools",
+        "stakeholder_handoffs"
+      ],
+      "hours": 3,
+      "prerequisites": [],
+      "task": "Walk through a documented handoff and resolve a synthetic legacy-tool scenario.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "cloud_fundamentals",
+      "title": "Azure Cloud Fundamentals",
+      "skills": [
+        "azure"
+      ],
+      "hours": 5,
+      "prerequisites": [],
+      "task": "Deploy a minimal, non-production service and explain identity and cost controls.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "kubernetes_foundations",
+      "title": "Kubernetes Foundations",
+      "skills": [
+        "kubernetes"
+      ],
+      "hours": 5,
+      "prerequisites": [
+        "cloud_fundamentals"
+      ],
+      "task": "Deploy and troubleshoot a sample container workload in a sandbox.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "delivery_pipeline",
+      "title": "CI/CD Delivery Basics",
+      "skills": [
+        "ci_cd"
+      ],
+      "hours": 4,
+      "prerequisites": [
+        "cloud_fundamentals"
+      ],
+      "task": "Demonstrate a reviewed build-and-deploy pipeline for the PoC.",
+      "pass_threshold_out_of_5": 3
+    },
+    {
+      "module_id": "architecture_design",
+      "title": "Architecture and Trade-off Design",
+      "skills": [
+        "architecture"
+      ],
+      "hours": 6,
+      "prerequisites": [],
+      "task": "Present an architecture decision record with alternatives and risks.",
+      "pass_threshold_out_of_5": 4
+    },
+    {
+      "module_id": "people_leadership",
+      "title": "People Leadership and Delegation",
+      "skills": [
+        "delegation",
+        "people_leadership"
+      ],
+      "hours": 6,
+      "prerequisites": [],
+      "task": "Run a role-play delegation and coaching conversation.",
+      "pass_threshold_out_of_5": 4
+    },
+    {
+      "module_id": "stakeholder_influence",
+      "title": "Stakeholder Influence",
+      "skills": [
+        "stakeholder_management"
+      ],
+      "hours": 4,
+      "prerequisites": [],
+      "task": "Present a stakeholder update and respond to a change request.",
+      "pass_threshold_out_of_5": 3
+    }
+  ]
+}

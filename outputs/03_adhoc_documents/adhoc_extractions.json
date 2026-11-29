@@ -1,0 +1,84 @@
+[
+  {
+    "employee_id": "SYN-001",
+    "doc_id": "KT-PA-001",
+    "doc_type": "kt_document",
+    "source": "team-wiki-kt-export",
+    "version": "v1",
+    "captured_at": "2026-11-26",
+    "document_sha256": "2e36437b5d12f764052621fda86fca8ddb93e54c30137554c49f51bf0ec8b409",
+    "reconciled_against": "JD-PA-3.2",
+    "extracted": [
+      {
+        "skill": "legacy_tools",
+        "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "stakeholder_handoffs",
+        "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "sql",
+        "evidence_snippet": "When the extract fails, a quick SQL fix is expected before noon.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "power_bi",
+        "evidence_snippet": "The team also expects the new joiner to present a short Power BI refresh summary in the Monday stand-up.",
+        "reconciliation": "candidate_unsaid_responsibility",
+        "catalogue_coverage": "uncovered_route_to_l_and_d",
+        "status": "pending_human_confirmation"
+      }
+    ],
+    "used_in_features": false
+  },
+  {
+    "employee_id": "SYN-003",
+    "doc_id": "MTG-AZPOC-001",
+    "doc_type": "meeting_notes",
+    "source": "poc-kickoff-notes",
+    "version": "v1",
+    "captured_at": "2026-11-28",
+    "document_sha256": "5ff7447851adb0650532d606361aebb7706817645e2659d62ed788a2e0177c6c",
+    "reconciled_against": "BRIEF-AZPOC-1.0",
+    "extracted": [
+      {
+        "skill": "azure",
+        "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "kubernetes",
+        "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "ci_cd",
+        "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+        "reconciliation": "matches_formal_jd_or_brief",
+        "catalogue_coverage": "covered",
+        "status": "pending_human_confirmation"
+      },
+      {
+        "skill": "secrets_management",
+        "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+        "reconciliation": "candidate_unsaid_responsibility",
+        "catalogue_coverage": "uncovered_route_to_l_and_d",
+        "status": "pending_human_confirmation"
+      }
+    ],
+    "used_in_features": false
+  }
+]

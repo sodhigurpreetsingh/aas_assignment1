@@ -1,0 +1,172 @@
+{
+  "feature_version": "features-1.1",
+  "materialization": "offline_and_online_share_compute_features",
+  "rows": [
+    {
+      "employee_id": "SYN-001",
+      "track": "onboarding",
+      "skill_gap_count": 2,
+      "skill_gap_ratio": 0.5,
+      "profile_role_match_ratio": 0.5,
+      "gap_skills": [
+        "legacy_tools",
+        "stakeholder_handoffs"
+      ],
+      "feedback_strength_count": 2,
+      "improvement_severity": 2,
+      "unsaid_responsibility_delta": 2,
+      "promotion_readiness_gap": null,
+      "stack_delta_count": 0,
+      "ramp_up_urgency_days": null,
+      "weekly_available_hours": 6.0,
+      "upcoming_high_load_windows": 1,
+      "upcoming_high_load_days": 2
+    },
+    {
+      "employee_id": "SYN-002",
+      "track": "promotion",
+      "skill_gap_count": 3,
+      "skill_gap_ratio": 0.75,
+      "profile_role_match_ratio": 0.5,
+      "gap_skills": [
+        "architecture",
+        "people_leadership",
+        "stakeholder_management"
+      ],
+      "feedback_strength_count": 4,
+      "improvement_severity": 3,
+      "unsaid_responsibility_delta": 0,
+      "promotion_readiness_gap": 0.75,
+      "stack_delta_count": 0,
+      "ramp_up_urgency_days": null,
+      "weekly_available_hours": 6.0,
+      "upcoming_high_load_windows": 1,
+      "upcoming_high_load_days": 3
+    },
+    {
+      "employee_id": "SYN-003",
+      "track": "work_stack_shift",
+      "skill_gap_count": 3,
+      "skill_gap_ratio": 1.0,
+      "profile_role_match_ratio": 0.0,
+      "gap_skills": [
+        "azure",
+        "ci_cd",
+        "kubernetes"
+      ],
+      "feedback_strength_count": 0,
+      "improvement_severity": 0,
+      "unsaid_responsibility_delta": 0,
+      "promotion_readiness_gap": null,
+      "stack_delta_count": 3,
+      "ramp_up_urgency_days": 18,
+      "weekly_available_hours": 6.0,
+      "upcoming_high_load_windows": 1,
+      "upcoming_high_load_days": 1
+    }
+  ],
+  "metadata": {
+    "skill_gap_count": {
+      "sources": [
+        "current_skills",
+        "target_role.required_skills",
+        "current_role.competency_matrix",
+        "target_role.competency_matrix"
+      ],
+      "formula": "count of missing target skills plus promotion competencies below target level",
+      "safeguard": "Only evidence available as of the input snapshot is used."
+    },
+    "skill_gap_ratio": {
+      "sources": [
+        "current_skills",
+        "target_role.required_skills"
+      ],
+      "formula": "skill_gap_count / max(1, count(target required skills))",
+      "safeguard": "Identical pure transform is used for batch and online retrieval."
+    },
+    "profile_role_match_ratio": {
+      "sources": [
+        "resume_skills",
+        "current_skills",
+        "project_history.skills",
+        "target_role.required_skills"
+      ],
+      "formula": "observed target skills / max(1, count(target required skills))",
+      "safeguard": "Only evidence present at the snapshot cutoff is considered."
+    },
+    "feedback_strength_count": {
+      "sources": [
+        "interview.strengths",
+        "appraisal.strengths",
+        "feedback_360.strengths"
+      ],
+      "formula": "count of recorded positive evidence items",
+      "safeguard": "Feedback is evidence for coaching only; never an automated employment decision."
+    },
+    "improvement_severity": {
+      "sources": [
+        "interview.severity",
+        "appraisal.severity",
+        "feedback_360.severity"
+      ],
+      "formula": "highest explicitly recorded development severity on a 1-3 scale; 0 when absent",
+      "safeguard": "Human-authored ratings only; no sentiment inference or protected-attribute proxy."
+    },
+    "unsaid_responsibility_delta": {
+      "sources": [
+        "week1_unsaid_skills"
+      ],
+      "formula": "count of documented informal responsibilities absent from current skills",
+      "safeguard": "Unsaid notes retain provenance and require manager/employee confirmation."
+    },
+    "promotion_readiness_gap": {
+      "sources": [
+        "track",
+        "skill_gap_ratio",
+        "target_role.competency_matrix"
+      ],
+      "formula": "skill_gap_ratio against the versioned target competency matrix for promotion; null otherwise",
+      "safeguard": "Development signal only; never a promotion decision or readiness verdict."
+    },
+    "stack_delta_count": {
+      "sources": [
+        "track",
+        "current_skills",
+        "target_role.required_skills"
+      ],
+      "formula": "count of target stack skills absent from current skills for stack shifts",
+      "safeguard": "Temporary assignment needs are separated from permanent role assessment."
+    },
+    "ramp_up_urgency_days": {
+      "sources": [
+        "assignment.delivery_deadline",
+        "as_of"
+      ],
+      "formula": "non-negative days between snapshot and assignment deadline",
+      "safeguard": "A planning signal only; urgency never lowers evaluation thresholds."
+    },
+    "weekly_available_hours": {
+      "sources": [
+        "schedule.weekly_hours"
+      ],
+      "formula": "validated employee-declared/approved weekly learning capacity",
+      "safeguard": "Affects dates only, not skill scores, plan eligibility, or evaluation bar."
+    },
+    "upcoming_high_load_windows": {
+      "sources": [
+        "schedule.high_load_windows",
+        "as_of"
+      ],
+      "formula": "count of release/audit/travel/PoC-demo windows overlapping the next 28 days",
+      "safeguard": "Calendar titles are never ingested; only window type and dates. Affects scheduling only."
+    },
+    "upcoming_high_load_days": {
+      "sources": [
+        "schedule.high_load_windows",
+        "as_of"
+      ],
+      "formula": "weekdays inside high-load windows within the next 28 days",
+      "safeguard": "Used to move evaluation checkpoints, never to lower skill scores or thresholds."
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "dataset_version": "synthetic-1.0",
+  "as_of": "2026-11-30",
+  "records": [
+    {
+      "employee_id": "SYN-001",
+      "track": "onboarding",
+      "as_of": "2026-11-30",
+      "current_skills": [
+        "python",
+        "sql"
+      ],
+      "target_role": {
+        "title": "People Analytics Associate",
+        "jd_version": "JD-PA-3.2",
+        "required_skills": [
+          "python",
+          "sql",
+          "stakeholder_handoffs",
+          "legacy_tools"
+        ]
+      },
+      "resume_skills": [
+        "python",
+        "sql",
+        "excel"
+      ],
+      "interview": {
+        "strengths": [
+          "structured problem solving",
+          "clear communication"
+        ],
+        "improvement_areas": [
+          "stakeholder_handoffs"
+        ],
+        "severity": 2
+      },
+      "week1_unsaid_skills": [
+        "legacy_tools",
+        "stakeholder_handoffs"
+      ],
+      "schedule": {
+        "weekly_hours": 6,
+        "shift": "day",
+        "high_load_windows": [
+          {
+            "window_type": "release",
+            "start_date": "2026-12-10",
+            "end_date": "2026-12-11"
+          }
+        ]
+      },
+      "rubric_catalogue_version": "CAT-2026.11",
+      "adhoc_documents": [
+        {
+          "doc_id": "KT-PA-001",
+          "doc_type": "kt_document",
+          "source": "team-wiki-kt-export",
+          "version": "v1",
+          "captured_at": "2026-11-26",
+          "text": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team. When the extract fails, a quick SQL fix is expected before noon. The team also expects the new joiner to present a short Power BI refresh summary in the Monday stand-up."
+        }
+      ],
+      "sources": [
+        "resume-v1",
+        "interview-v2",
+        "jd-JD-PA-3.2",
+        "week1-checkin-v1",
+        "kt-KT-PA-001-v1"
+      ]
+    },
+    {
+      "employee_id": "SYN-002",
+      "track": "promotion",
+      "as_of": "2026-11-30",
+      "current_skills": [
+        "sql",
+        "stakeholder_management",
+        "delivery"
+      ],
+      "current_role": {
+        "title": "Analytics Specialist",
+        "jd_version": "JD-AS-2.0",
+        "required_skills": [
+          "sql",
+          "stakeholder_management",
+          "delivery"
+        ],
+        "competency_matrix": [
+          {
+            "skill": "sql",
+            "level": 3
+          },
+          {
+            "skill": "stakeholder_management",
+            "level": 2
+          },
+          {
+            "skill": "delivery",
+            "level": 3
+          }
+        ]
+      },
+      "target_role": {
+        "title": "Analytics Team Lead",
+        "jd_version": "JD-ATL-2.1",
+        "required_skills": [
+          "sql",
+          "architecture",
+          "people_leadership",
+          "stakeholder_management"
+        ],
+        "competency_matrix": [
+          {
+            "skill": "sql",
+            "target_level": 3
+          },
+          {
+            "skill": "architecture",
+            "target_level": 4
+          },
+          {
+            "skill": "people_leadership",
+            "target_level": 4
+          },
+          {
+            "skill": "stakeholder_management",
+            "target_level": 3
+          }
+        ]
+      },
+      "appraisal": {
+        "strengths": [
+          "reliable delivery",
+          "mentoring"
+        ],
+        "improvement_areas": [
+          "architecture",
+          "people_leadership"
+        ],
+        "severity": 3
+      },
+      "project_history": [
+        {
+          "project": "Synthetic reporting modernization",
+          "skills": [
+            "sql",
+            "delivery"
+          ]
+        }
+      ],
+      "schedule": {
+        "weekly_hours": 6,
+        "shift": "rotating",
+        "high_load_windows": [
+          {
+            "window_type": "travel",
+            "start_date": "2026-12-15",
+            "end_date": "2026-12-17"
+          }
+        ]
+      },
+      "rubric_catalogue_version": "CAT-2026.11",
+      "feedback_360": {
+        "strengths": [
+          "collaboration",
+          "delivery"
+        ],
+        "improvement_areas": [
+          "delegation"
+        ],
+        "severity": 2
+      },
+      "sources": [
+        "hrms-review-2026H1",
+        "project-history-2026",
+        "mentor-feedback-v1",
+        "jd-JD-ATL-2.1"
+      ]
+    },
+    {
+      "employee_id": "SYN-003",
+      "track": "work_stack_shift",
+      "as_of": "2026-11-30",
+      "current_skills": [
+        "python",
+        "sql"
+      ],
+      "target_role": {
+        "title": "Azure PoC Engineer",
+        "jd_version": "BRIEF-AZPOC-1.0",
+        "required_skills": [
+          "azure",
+          "kubernetes",
+          "ci_cd"
+        ]
+      },
+      "assignment": {
+        "brief": "Build a secure deployment PoC for a demo; current stack is Python and SQL.",
+        "target_skills": [
+          "azure",
+          "kubernetes",
+          "ci_cd"
+        ],
+        "delivery_deadline": "2026-12-18"
+      },
+      "schedule": {
+        "weekly_hours": 6,
+        "shift": "day",
+        "high_load_windows": [
+          {
+            "window_type": "poc_demo",
+            "start_date": "2026-12-18",
+            "end_date": "2026-12-18"
+          }
+        ]
+      },
+      "rubric_catalogue_version": "CAT-2026.11",
+      "adhoc_documents": [
+        {
+          "doc_id": "MTG-AZPOC-001",
+          "doc_type": "meeting_notes",
+          "source": "poc-kickoff-notes",
+          "version": "v1",
+          "captured_at": "2026-11-28",
+          "text": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline. Security review requires secrets to be held in Azure Key Vault."
+        }
+      ],
+      "sources": [
+        "assignment-brief-AZPOC-1.0",
+        "skills-profile-v3",
+        "calendar-2026W49",
+        "meeting-MTG-AZPOC-001-v1"
+      ]
+    },
+    {
+      "employee_id": "SYN-004",
+      "track": "onboarding",
+      "as_of": "2026-11-30",
+      "current_skills": [
+        "python"
+      ],
+      "target_role": {
+        "title": "Data Analyst",
+        "required_skills": [
+          "sql",
+          "stakeholder_handoffs"
+        ]
+      },
+      "interview": {
+        "strengths": [
+          "good communication"
+        ],
+        "improvement_areas": [
+          "sql"
+        ]
+      },
+      "evidence_conflicts": [
+        "Interview notes say SQL is a strength while the hiring assessor records no SQL experience."
+      ],
+      "notes": "Contact candidate at candidate@example.invalid",
+      "schedule": {
+        "weekly_hours": 6,
+        "shift": "day"
+      },
+      "rubric_catalogue_version": "CAT-2025.04",
+      "sources": [
+        "interview-v1",
+        "jd-unversioned"
+      ]
+    }
+  ]
+}

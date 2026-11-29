@@ -1,0 +1,1069 @@
+[
+  {
+    "role": "employee",
+    "subject": "SYN-001",
+    "visible": {
+      "adhoc_candidates": [
+        {
+          "skill": "legacy_tools",
+          "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "stakeholder_handoffs",
+          "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "sql",
+          "evidence_snippet": "When the extract fails, a quick SQL fix is expected before noon.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "power_bi",
+          "evidence_snippet": "The team also expects the new joiner to present a short Power BI refresh summary in the Monday stand-up.",
+          "reconciliation": "candidate_unsaid_responsibility",
+          "catalogue_coverage": "uncovered_route_to_l_and_d",
+          "status": "pending_human_confirmation"
+        }
+      ],
+      "gap_skills": [
+        "legacy_tools",
+        "stakeholder_handoffs"
+      ],
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "handoffs_and_legacy",
+            "title": "Team Handoffs and Legacy Tools",
+            "prerequisites": [],
+            "hours": 3,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-11",
+            "evaluation": {
+              "deliverable": "Walk through a documented handoff and resolve a synthetic legacy-tool scenario.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-14",
+              "checkpoint_moved_for_high_load": true
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "features",
+      "high_load_windows",
+      "interview_notes",
+      "learning_features",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "manager",
+    "subject": "SYN-001",
+    "visible": {
+      "adhoc_candidates": [
+        {
+          "skill": "legacy_tools",
+          "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "stakeholder_handoffs",
+          "evidence_snippet": "Every Thursday the weekly attrition extract is pulled from the legacy ReportHub tool and handed off to the HRBP team.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "sql",
+          "evidence_snippet": "When the extract fails, a quick SQL fix is expected before noon.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "power_bi",
+          "evidence_snippet": "The team also expects the new joiner to present a short Power BI refresh summary in the Monday stand-up.",
+          "reconciliation": "candidate_unsaid_responsibility",
+          "catalogue_coverage": "uncovered_route_to_l_and_d",
+          "status": "pending_human_confirmation"
+        }
+      ],
+      "features": {
+        "employee_id": "SYN-001",
+        "track": "onboarding",
+        "skill_gap_count": 2,
+        "skill_gap_ratio": 0.5,
+        "profile_role_match_ratio": 0.5,
+        "gap_skills": [
+          "legacy_tools",
+          "stakeholder_handoffs"
+        ],
+        "feedback_strength_count": 2,
+        "improvement_severity": 2,
+        "unsaid_responsibility_delta": 2,
+        "promotion_readiness_gap": null,
+        "stack_delta_count": 0,
+        "ramp_up_urgency_days": null,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 2
+      },
+      "high_load_windows": [
+        {
+          "window_type": "release",
+          "start_date": "2026-12-10",
+          "end_date": "2026-12-11"
+        }
+      ],
+      "interview_notes": {
+        "strengths": [
+          "structured problem solving",
+          "clear communication"
+        ],
+        "improvement_areas": [
+          "stakeholder_handoffs"
+        ],
+        "severity": 2
+      },
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "handoffs_and_legacy",
+            "title": "Team Handoffs and Legacy Tools",
+            "prerequisites": [],
+            "hours": 3,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-11",
+            "evaluation": {
+              "deliverable": "Walk through a documented handoff and resolve a synthetic legacy-tool scenario.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-14",
+              "checkpoint_moved_for_high_load": true
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      },
+      "shift_pattern": "day"
+    },
+    "withheld_sections": []
+  },
+  {
+    "role": "l_and_d_partner",
+    "subject": "SYN-001",
+    "visible": {
+      "learning_features": {
+        "employee_id": "SYN-001",
+        "track": "onboarding",
+        "skill_gap_count": 2,
+        "skill_gap_ratio": 0.5,
+        "profile_role_match_ratio": 0.5,
+        "gap_skills": [
+          "legacy_tools",
+          "stakeholder_handoffs"
+        ],
+        "unsaid_responsibility_delta": 2,
+        "promotion_readiness_gap": null,
+        "stack_delta_count": 0,
+        "ramp_up_urgency_days": null,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 2
+      },
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "handoffs_and_legacy",
+            "title": "Team Handoffs and Legacy Tools",
+            "prerequisites": [],
+            "hours": 3,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-11",
+            "evaluation": {
+              "deliverable": "Walk through a documented handoff and resolve a synthetic legacy-tool scenario.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-14",
+              "checkpoint_moved_for_high_load": true
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "adhoc_candidates",
+      "features",
+      "gap_skills",
+      "high_load_windows",
+      "interview_notes",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "sme_assessor",
+    "subject": "PSN-2954b23d6a",
+    "visible": {
+      "evaluation_tasks": [
+        {
+          "title": "Team Handoffs and Legacy Tools",
+          "deliverable": "Walk through a documented handoff and resolve a synthetic legacy-tool scenario.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 3,
+          "checkpoint_date": "2026-12-14"
+        }
+      ]
+    },
+    "withheld_sections": [
+      "adhoc_candidates",
+      "features",
+      "gap_skills",
+      "high_load_windows",
+      "interview_notes",
+      "learning_features",
+      "plan",
+      "schedule_capacity",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "employee",
+    "subject": "SYN-002",
+    "visible": {
+      "gap_skills": [
+        "architecture",
+        "people_leadership",
+        "stakeholder_management"
+      ],
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "architecture_design",
+            "title": "Architecture and Trade-off Design",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-16",
+            "evaluation": {
+              "deliverable": "Present an architecture decision record with alternatives and risks.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-18",
+              "checkpoint_moved_for_high_load": true
+            }
+          },
+          {
+            "module_id": "people_leadership",
+            "title": "People Leadership and Delegation",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-12-17",
+            "due_date": "2026-12-23",
+            "evaluation": {
+              "deliverable": "Run a role-play delegation and coaching conversation.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-23",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "stakeholder_influence",
+            "title": "Stakeholder Influence",
+            "prerequisites": [],
+            "hours": 4,
+            "start_date": "2026-12-24",
+            "due_date": "2026-12-29",
+            "evaluation": {
+              "deliverable": "Present a stakeholder update and respond to a change request.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-29",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "appraisal_notes",
+      "features",
+      "feedback_360_notes",
+      "high_load_windows",
+      "learning_features",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "manager",
+    "subject": "SYN-002",
+    "visible": {
+      "appraisal_notes": {
+        "strengths": [
+          "reliable delivery",
+          "mentoring"
+        ],
+        "improvement_areas": [
+          "architecture",
+          "people_leadership"
+        ],
+        "severity": 3
+      },
+      "features": {
+        "employee_id": "SYN-002",
+        "track": "promotion",
+        "skill_gap_count": 3,
+        "skill_gap_ratio": 0.75,
+        "profile_role_match_ratio": 0.5,
+        "gap_skills": [
+          "architecture",
+          "people_leadership",
+          "stakeholder_management"
+        ],
+        "feedback_strength_count": 4,
+        "improvement_severity": 3,
+        "unsaid_responsibility_delta": 0,
+        "promotion_readiness_gap": 0.75,
+        "stack_delta_count": 0,
+        "ramp_up_urgency_days": null,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 3
+      },
+      "high_load_windows": [
+        {
+          "window_type": "travel",
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-17"
+        }
+      ],
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "architecture_design",
+            "title": "Architecture and Trade-off Design",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-16",
+            "evaluation": {
+              "deliverable": "Present an architecture decision record with alternatives and risks.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-18",
+              "checkpoint_moved_for_high_load": true
+            }
+          },
+          {
+            "module_id": "people_leadership",
+            "title": "People Leadership and Delegation",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-12-17",
+            "due_date": "2026-12-23",
+            "evaluation": {
+              "deliverable": "Run a role-play delegation and coaching conversation.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-23",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "stakeholder_influence",
+            "title": "Stakeholder Influence",
+            "prerequisites": [],
+            "hours": 4,
+            "start_date": "2026-12-24",
+            "due_date": "2026-12-29",
+            "evaluation": {
+              "deliverable": "Present a stakeholder update and respond to a change request.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-29",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      },
+      "shift_pattern": "rotating"
+    },
+    "withheld_sections": [
+      "feedback_360_notes"
+    ]
+  },
+  {
+    "role": "l_and_d_partner",
+    "subject": "SYN-002",
+    "visible": {
+      "learning_features": {
+        "employee_id": "SYN-002",
+        "track": "promotion",
+        "skill_gap_count": 3,
+        "skill_gap_ratio": 0.75,
+        "profile_role_match_ratio": 0.5,
+        "gap_skills": [
+          "architecture",
+          "people_leadership",
+          "stakeholder_management"
+        ],
+        "unsaid_responsibility_delta": 0,
+        "promotion_readiness_gap": 0.75,
+        "stack_delta_count": 0,
+        "ramp_up_urgency_days": null,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 3
+      },
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": false,
+        "modules": [
+          {
+            "module_id": "architecture_design",
+            "title": "Architecture and Trade-off Design",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-16",
+            "evaluation": {
+              "deliverable": "Present an architecture decision record with alternatives and risks.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-18",
+              "checkpoint_moved_for_high_load": true
+            }
+          },
+          {
+            "module_id": "people_leadership",
+            "title": "People Leadership and Delegation",
+            "prerequisites": [],
+            "hours": 6,
+            "start_date": "2026-12-17",
+            "due_date": "2026-12-23",
+            "evaluation": {
+              "deliverable": "Run a role-play delegation and coaching conversation.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 4,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-23",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "stakeholder_influence",
+            "title": "Stakeholder Influence",
+            "prerequisites": [],
+            "hours": 4,
+            "start_date": "2026-12-24",
+            "due_date": "2026-12-29",
+            "evaluation": {
+              "deliverable": "Present a stakeholder update and respond to a change request.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-29",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "appraisal_notes",
+      "features",
+      "feedback_360_notes",
+      "gap_skills",
+      "high_load_windows",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "sme_assessor",
+    "subject": "PSN-50e5005474",
+    "visible": {
+      "evaluation_tasks": [
+        {
+          "title": "Architecture and Trade-off Design",
+          "deliverable": "Present an architecture decision record with alternatives and risks.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 4,
+          "checkpoint_date": "2026-12-18"
+        },
+        {
+          "title": "People Leadership and Delegation",
+          "deliverable": "Run a role-play delegation and coaching conversation.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 4,
+          "checkpoint_date": "2026-12-23"
+        },
+        {
+          "title": "Stakeholder Influence",
+          "deliverable": "Present a stakeholder update and respond to a change request.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 3,
+          "checkpoint_date": "2026-12-29"
+        }
+      ]
+    },
+    "withheld_sections": [
+      "appraisal_notes",
+      "features",
+      "feedback_360_notes",
+      "gap_skills",
+      "high_load_windows",
+      "learning_features",
+      "plan",
+      "schedule_capacity",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "employee",
+    "subject": "SYN-003",
+    "visible": {
+      "adhoc_candidates": [
+        {
+          "skill": "azure",
+          "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "kubernetes",
+          "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "ci_cd",
+          "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "secrets_management",
+          "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+          "reconciliation": "candidate_unsaid_responsibility",
+          "catalogue_coverage": "uncovered_route_to_l_and_d",
+          "status": "pending_human_confirmation"
+        }
+      ],
+      "gap_skills": [
+        "azure",
+        "ci_cd",
+        "kubernetes"
+      ],
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": true,
+        "modules": [
+          {
+            "module_id": "cloud_fundamentals",
+            "title": "Azure Cloud Fundamentals",
+            "prerequisites": [],
+            "hours": 5,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-15",
+            "evaluation": {
+              "deliverable": "Deploy a minimal, non-production service and explain identity and cost controls.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-15",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "delivery_pipeline",
+            "title": "CI/CD Delivery Basics",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 4,
+            "start_date": "2026-12-16",
+            "due_date": "2026-12-21",
+            "evaluation": {
+              "deliverable": "Demonstrate a reviewed build-and-deploy pipeline for the PoC.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-21",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "kubernetes_foundations",
+            "title": "Kubernetes Foundations",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 5,
+            "start_date": "2026-12-22",
+            "due_date": "2026-12-28",
+            "evaluation": {
+              "deliverable": "Deploy and troubleshoot a sample container workload in a sandbox.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-28",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "features",
+      "high_load_windows",
+      "learning_features",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "manager",
+    "subject": "SYN-003",
+    "visible": {
+      "adhoc_candidates": [
+        {
+          "skill": "azure",
+          "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "kubernetes",
+          "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "ci_cd",
+          "evidence_snippet": "PoC kickoff: the client wants the demo deployed on AKS with a GitHub Actions pipeline.",
+          "reconciliation": "matches_formal_jd_or_brief",
+          "catalogue_coverage": "covered",
+          "status": "pending_human_confirmation"
+        },
+        {
+          "skill": "secrets_management",
+          "evidence_snippet": "Security review requires secrets to be held in Azure Key Vault.",
+          "reconciliation": "candidate_unsaid_responsibility",
+          "catalogue_coverage": "uncovered_route_to_l_and_d",
+          "status": "pending_human_confirmation"
+        }
+      ],
+      "features": {
+        "employee_id": "SYN-003",
+        "track": "work_stack_shift",
+        "skill_gap_count": 3,
+        "skill_gap_ratio": 1.0,
+        "profile_role_match_ratio": 0.0,
+        "gap_skills": [
+          "azure",
+          "ci_cd",
+          "kubernetes"
+        ],
+        "feedback_strength_count": 0,
+        "improvement_severity": 0,
+        "unsaid_responsibility_delta": 0,
+        "promotion_readiness_gap": null,
+        "stack_delta_count": 3,
+        "ramp_up_urgency_days": 18,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 1
+      },
+      "high_load_windows": [
+        {
+          "window_type": "poc_demo",
+          "start_date": "2026-12-18",
+          "end_date": "2026-12-18"
+        }
+      ],
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": true,
+        "modules": [
+          {
+            "module_id": "cloud_fundamentals",
+            "title": "Azure Cloud Fundamentals",
+            "prerequisites": [],
+            "hours": 5,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-15",
+            "evaluation": {
+              "deliverable": "Deploy a minimal, non-production service and explain identity and cost controls.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-15",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "delivery_pipeline",
+            "title": "CI/CD Delivery Basics",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 4,
+            "start_date": "2026-12-16",
+            "due_date": "2026-12-21",
+            "evaluation": {
+              "deliverable": "Demonstrate a reviewed build-and-deploy pipeline for the PoC.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-21",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "kubernetes_foundations",
+            "title": "Kubernetes Foundations",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 5,
+            "start_date": "2026-12-22",
+            "due_date": "2026-12-28",
+            "evaluation": {
+              "deliverable": "Deploy and troubleshoot a sample container workload in a sandbox.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-28",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      },
+      "shift_pattern": "day"
+    },
+    "withheld_sections": []
+  },
+  {
+    "role": "l_and_d_partner",
+    "subject": "SYN-003",
+    "visible": {
+      "learning_features": {
+        "employee_id": "SYN-003",
+        "track": "work_stack_shift",
+        "skill_gap_count": 3,
+        "skill_gap_ratio": 1.0,
+        "profile_role_match_ratio": 0.0,
+        "gap_skills": [
+          "azure",
+          "ci_cd",
+          "kubernetes"
+        ],
+        "unsaid_responsibility_delta": 0,
+        "promotion_readiness_gap": null,
+        "stack_delta_count": 3,
+        "ramp_up_urgency_days": 18,
+        "weekly_available_hours": 6.0,
+        "upcoming_high_load_windows": 1,
+        "upcoming_high_load_days": 1
+      },
+      "plan": {
+        "plan_version": "v2",
+        "deadline_risk": true,
+        "modules": [
+          {
+            "module_id": "cloud_fundamentals",
+            "title": "Azure Cloud Fundamentals",
+            "prerequisites": [],
+            "hours": 5,
+            "start_date": "2026-11-30",
+            "due_date": "2026-12-15",
+            "evaluation": {
+              "deliverable": "Deploy a minimal, non-production service and explain identity and cost controls.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-15",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "delivery_pipeline",
+            "title": "CI/CD Delivery Basics",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 4,
+            "start_date": "2026-12-16",
+            "due_date": "2026-12-21",
+            "evaluation": {
+              "deliverable": "Demonstrate a reviewed build-and-deploy pipeline for the PoC.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-21",
+              "checkpoint_moved_for_high_load": false
+            }
+          },
+          {
+            "module_id": "kubernetes_foundations",
+            "title": "Kubernetes Foundations",
+            "prerequisites": [
+              "cloud_fundamentals"
+            ],
+            "hours": 5,
+            "start_date": "2026-12-22",
+            "due_date": "2026-12-28",
+            "evaluation": {
+              "deliverable": "Deploy and troubleshoot a sample container workload in a sandbox.",
+              "rubric": [
+                "Technical correctness",
+                "Practical execution",
+                "Reasoning and documentation"
+              ],
+              "pass_threshold_out_of_5": 3,
+              "reviewer": "designated SME; manager confirms completion",
+              "human_signoff_required": true,
+              "checkpoint_date": "2026-12-28",
+              "checkpoint_moved_for_high_load": false
+            }
+          }
+        ]
+      },
+      "schedule_capacity": {
+        "weekly_hours": 6
+      }
+    },
+    "withheld_sections": [
+      "adhoc_candidates",
+      "features",
+      "gap_skills",
+      "high_load_windows",
+      "shift_pattern"
+    ]
+  },
+  {
+    "role": "sme_assessor",
+    "subject": "PSN-cea3b8fb7e",
+    "visible": {
+      "evaluation_tasks": [
+        {
+          "title": "Azure Cloud Fundamentals",
+          "deliverable": "Deploy a minimal, non-production service and explain identity and cost controls.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 3,
+          "checkpoint_date": "2026-12-15"
+        },
+        {
+          "title": "CI/CD Delivery Basics",
+          "deliverable": "Demonstrate a reviewed build-and-deploy pipeline for the PoC.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 3,
+          "checkpoint_date": "2026-12-21"
+        },
+        {
+          "title": "Kubernetes Foundations",
+          "deliverable": "Deploy and troubleshoot a sample container workload in a sandbox.",
+          "rubric": [
+            "Technical correctness",
+            "Practical execution",
+            "Reasoning and documentation"
+          ],
+          "pass_threshold_out_of_5": 3,
+          "checkpoint_date": "2026-12-28"
+        }
+      ]
+    },
+    "withheld_sections": [
+      "adhoc_candidates",
+      "features",
+      "gap_skills",
+      "high_load_windows",
+      "learning_features",
+      "plan",
+      "schedule_capacity",
+      "shift_pattern"
+    ]
+  }
+]

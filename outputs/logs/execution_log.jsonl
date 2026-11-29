@@ -1,0 +1,7 @@
+{"timestamp": "2026-11-28T17:44:58.695320+05:30", "run_id": "run-20261128T174458", "stage": "ingestion", "status": "passed", "details": {"bronze_records": 4, "dataset_version": "synthetic-1.0", "catalogue_version": "CAT-2026.11"}}
+{"timestamp": "2026-11-28T17:44:58.700438+05:30", "run_id": "run-20261128T174458", "stage": "quality_gate", "status": "passed", "details": {"accepted": 3, "quarantined": 1, "routed_to": ["hiring_or_reporting_manager", "l_and_d_partner", "privacy_steward", "role_owner_hrbp"]}}
+{"timestamp": "2026-11-28T17:44:58.703686+05:30", "run_id": "run-20261128T174458", "stage": "adhoc_parsing", "status": "passed", "details": {"documents": 2, "candidates_pending_confirmation": 8}}
+{"timestamp": "2026-11-28T17:44:58.706766+05:30", "run_id": "run-20261128T174458", "stage": "feature_store", "status": "passed", "details": {"rows": 3, "feature_version": "features-1.1"}}
+{"timestamp": "2026-11-28T17:44:58.708814+05:30", "run_id": "run-20261128T174458", "stage": "plan_generation", "status": "passed", "details": {"plans": 3, "rule_version": "rules-1.1"}}
+{"timestamp": "2026-11-28T17:44:58.711007+05:30", "run_id": "run-20261128T174458", "stage": "schedule_event", "status": "passed", "details": {"updated": 3, "event_id": "SCH-2026-001"}}
+{"timestamp": "2026-11-28T17:44:58.715422+05:30", "run_id": "run-20261128T174458", "stage": "access_control", "status": "passed", "details": {"views": 12, "roles": ["employee", "l_and_d_partner", "manager", "sme_assessor"]}}
